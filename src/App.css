@@ -1,0 +1,139 @@
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+}
+
+/* BAC display */
+.bac {
+  text-align: center;
+  padding: 28px 16px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  transition: background 0.3s;
+}
+.bac-value {
+  font-size: clamp(48px, 18vw, 88px);
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.bac-label {
+  margin-top: 8px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+.bac.sober { background: #1e293b; }
+.bac.ok { background: #14532d; }
+.bac.warn { background: #854d0e; }
+.bac.danger { background: #7f1d1d; }
+
+/* Shared label/input look */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  opacity: 0.85;
+  flex: 1;
+  min-width: 0;
+}
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px; /* >=16px avoids iOS zoom-on-focus */
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.profile {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+/* One-line drink entry */
+.entry {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.entry label {
+  font-size: 11px;
+}
+.entry input {
+  padding: 10px 6px;
+  text-align: center;
+}
+.add {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Drink list */
+.drinks {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.drinks li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: #1e293b;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.drinks li.empty {
+  justify-content: center;
+  opacity: 0.6;
+  font-size: 14px;
+}
+.drinks li button {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 16px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.reset {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #7f1d1d;
+  border-radius: 10px;
+  background: transparent;
+  color: #fca5a5;
+  font-size: 16px;
+  font-weight: 600;
+}
+.reset:disabled {
+  opacity: 0.4;
+}
+
+.disclaimer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.55;
+}
+
+button {
+  cursor: pointer;
+}
